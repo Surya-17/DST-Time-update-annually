@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+logs/*
+!logs/.gitkeep
+
+postgres_data/
