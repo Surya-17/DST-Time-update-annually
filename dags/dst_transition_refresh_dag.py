@@ -65,7 +65,7 @@ def _find_transition_utc(year: int, month: int, timezone_name: str) -> datetime:
 with DAG(
     dag_id=DAG_ID,
     start_date=datetime(2025, 1, 1),
-    schedule="0 0 1 1 *",
+    schedule="0 5 1 1 *",
     catchup=False,
     max_active_runs=1,
     tags=["dst", "timezone", "annual", "postgres"],
